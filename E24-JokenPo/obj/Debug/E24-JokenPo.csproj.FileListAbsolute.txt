@@ -1,0 +1,20 @@
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\bin\Debug\E24-JokenPo.exe.config
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\bin\Debug\E24-JokenPo.exe
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\bin\Debug\E24-JokenPo.pdb
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.csproj.AssemblyReference.cache
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24_JokenPo.Form1.resources
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24_JokenPo.Properties.Resources.resources
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.csproj.GenerateResource.cache
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.csproj.CoreCompileInputs.cache
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.exe
+C:\Users\nilton.cmsjunior\source\repos\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.pdb
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.csproj.AssemblyReference.cache
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24_JokenPo.Form1.resources
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24_JokenPo.Properties.Resources.resources
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.csproj.GenerateResource.cache
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.csproj.CoreCompileInputs.cache
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.exe
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\obj\Debug\E24-JokenPo.pdb
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\bin\Debug\E24-JokenPo.exe.config
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\bin\Debug\E24-JokenPo.exe
+T:\Cursos Tecnicos\9900284305_TECINF_E2024_T16022026\E24-JokenPo\E24-JokenPo\bin\Debug\E24-JokenPo.pdb
